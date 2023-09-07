@@ -4,6 +4,8 @@ Boas vindas!
 
 Este repositório contém a tradução (em desenvolvimento) do livro [R for Data Science (2e)](https://r4ds.hadley.nz/) pela equipe de pessoas voluntárias da comunidade brasileira de R.
 
+A tradução foi [autorizada por um dos autores do livro](https://github.com/hadley/r4ds/issues/955).
+
 Neste arquivo, descrevemos instruções para as pessoas que desejam contribuir com a tradução do livro para Português.
 
 Este guia foi inspirado no *[Proyecto de traducción colaborativa de "R para Ciencia de Datos"](https://github.com/cienciadedatos/documentacion-traduccion-r4ds)*.
@@ -73,5 +75,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 - Não alterar a identação dos blocos de código.
 
 - As bases de dados a serem usadas devem ser do [pacote dados](https://github.com/cienciadedatos/dados).
+
+- Na tradução, evite alterar o significado das frases.
 
  **EM CONSTRUÇÃO**
