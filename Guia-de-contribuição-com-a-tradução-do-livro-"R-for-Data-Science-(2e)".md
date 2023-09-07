@@ -89,8 +89,15 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - As bases de dados a serem usadas devem ser do [pacote dados](https://github.com/cienciadedatos/dados).
 
-- Na tradução, evite alterar o significado das frases.
+- Evite alterar o significado das frases.
 
-- Ao traduzir um termo que não é tão comum em português, escreva a versão original também entre parênteses e em itálico. Exemplo: dados faltantes (*missing values*). 
+- Evite definir um gênero para a pessoa que está lendo, usando uma linguagem mais neutra. Por exemplo: prefira usar "te orientar" ao invés de "orientá-lo". @brunomioto
+
+- Ao traduzir um termo que não é tão comum em português, escreva a versão original também entre parênteses e em itálico. Exemplo: dados faltantes (*missing values*). Exemplos:
+
+| Termo em inglês | Exemplo traduzido |
+|-----------------|-------------------|
+| missing values| valores faltantes (*missing values*) |
+| aesthetic | atributos estéticos (*aesthetic*) |
 
  **EM CONSTRUÇÃO**
