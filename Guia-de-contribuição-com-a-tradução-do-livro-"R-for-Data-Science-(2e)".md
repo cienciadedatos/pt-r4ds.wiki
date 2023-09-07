@@ -63,5 +63,15 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 - Com o pull request da versão 1 da tradução criado, duas pessoas deverão realizar a tradução, devendo ser indicadas também no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/).
 
 - Os comentários sobre a tradução devem ser feitos no próprio pull request.
+    > TO DO: Fazer um guia sobre como fazer a revisão da tradução no GitHub.
 
 - Após a finalização da revisão, os comentários deverão ser resolvidos (aceitos ou respondidos), e o pull request será aceito.
+
+
+## Orientações gerais sobre a tradução
+
+- Não alterar a identação dos blocos de código.
+
+- As bases de dados a serem usadas devem ser do [pacote dados](https://github.com/cienciadedatos/dados).
+
+ **EM CONSTRUÇÃO**
