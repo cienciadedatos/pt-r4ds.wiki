@@ -10,6 +10,8 @@ Neste arquivo, descrevemos instruções para as pessoas que desejam contribuir c
 
 Este guia foi inspirado no *[Proyecto de traducción colaborativa de "R para Ciencia de Datos"](https://github.com/cienciadedatos/documentacion-traduccion-r4ds)*.
 
+Essa tradução **não** tem relação com a tradução para Português da primeira edição do livro.
+
 
 ## Contato
 
@@ -92,6 +94,13 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 - Evite alterar o significado das frases.
 
 - Evite definir um gênero para a pessoa que está lendo, usando uma linguagem mais neutra. Por exemplo: prefira usar "te orientar" ao invés de "orientá-lo". @brunomioto
+
+- Não traduzir os outputs do R, como mensagens de erro, warnings, resultados, entre outros. Caso seja necessário, execute o código e copie e cole o output do console atualizado.
+
+- Não traduzir nome de funções do R.
+
+- Não editar as marcações de markdown ao longo do texto.
+
 
 - Ao traduzir um termo que não é tão comum em português, escreva a versão original também entre parênteses e em itálico. Exemplo: dados faltantes (*missing values*). Exemplos:
 
