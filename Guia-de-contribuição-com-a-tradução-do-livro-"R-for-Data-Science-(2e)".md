@@ -19,6 +19,8 @@ A equipe de tradução utiliza o [Slack da Latin-R](https://latin-r.slack.com/jo
 
 ## Links úteis
 
+- [Link temporário para o livro: versão em tradução](https://cienciadedatos.github.io/pt-r4ds/), com capítulos traduzidos
+
 - [Slack da Latin-R](https://latin-r.slack.com/join/shared_invite/enQtNDA3MjM3MTQwOTM1LTg3ZWMyNWU3MGI2MGM5YzU0MGU4NWE5NjYwMjBhMGZmYTQzYTA0ODZlOTE1NDc0YzIwM2NhYTJiNDQyZjMzZjc)
 
 - [Projeto de acompanhamento da tradução](https://github.com/orgs/cienciadedatos/projects/2/views/1)
