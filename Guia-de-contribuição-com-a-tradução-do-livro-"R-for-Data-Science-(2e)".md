@@ -58,10 +58,10 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - Uma vez concluída a proposta de tradução, é necessário verificar se é possível gerar o livro em formato html localmente. Os arquivos HTML gerados localmente não devem ser adicionados na branch.
 
-- Após essa verificação, criar um pull request. 
+- Após essa verificação, criar um pull request. O nome do pull request deve ser estruturado da seguinte forma: "Tradução: {nome_do_arquivo.qmd}".
 
 - Com o pull request da versão 1 da tradução criado, duas pessoas deverão realizar a tradução, devendo ser indicadas também no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/).
 
--  Os comentários sobre a tradução devem ser feitos no próprio pull request.
+- Os comentários sobre a tradução devem ser feitos no próprio pull request.
 
 - Após a finalização da revisão, os comentários deverão ser resolvidos (aceitos ou respondidos), e o pull request será aceito.
