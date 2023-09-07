@@ -91,4 +91,6 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - Na tradução, evite alterar o significado das frases.
 
+- Ao traduzir um termo que não é tão comum em português, escreva a versão original também entre parênteses e em itálico. Exemplo: dados faltantes (*missing values*). 
+
  **EM CONSTRUÇÃO**
