@@ -17,6 +17,17 @@ A pessoa responsável pela gestão da tradução é a [@beatrizmilz](https://git
 
 A equipe de tradução utiliza o [Slack da Latin-R](https://latin-r.slack.com/join/shared_invite/enQtNDA3MjM3MTQwOTM1LTg3ZWMyNWU3MGI2MGM5YzU0MGU4NWE5NjYwMjBhMGZmYTQzYTA0ODZlOTE1NDc0YzIwM2NhYTJiNDQyZjMzZjc) para conversar sobre a tradução, em um canal chamado `#traducao-r4ds`.
 
+## Links úteis
+
+- [Slack da Latin-R](https://latin-r.slack.com/join/shared_invite/enQtNDA3MjM3MTQwOTM1LTg3ZWMyNWU3MGI2MGM5YzU0MGU4NWE5NjYwMjBhMGZmYTQzYTA0ODZlOTE1NDc0YzIwM2NhYTJiNDQyZjMzZjc)
+
+- [Projeto de acompanhamento da tradução](https://github.com/orgs/cienciadedatos/projects/2/views/1)
+
+- Capítulos que precisam de responsável pela tradução: [capítulos listados na primeira coluna](https://github.com/orgs/cienciadedatos/projects/2/views/1)
+
+- [Traduções que precisam de revisor(a)](https://github.com/cienciadedatos/pt-r4ds/pulls?q=is%3Apr+is%3Aopen+label%3A%22Precisa%3A+Revisor%28a%29%22)
+
+
 ## Como contribuir
 
 Nós precisamos da colaboração das pessoas da comunidade brasileira de R para que a tradução do livro seja realizada!
