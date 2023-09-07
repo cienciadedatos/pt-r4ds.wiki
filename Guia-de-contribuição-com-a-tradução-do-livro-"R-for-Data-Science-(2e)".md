@@ -37,5 +37,31 @@ As bases de dados utilizadas no livro foram traduzidas no [pacote dados](https:/
 
 Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](https://github.com/cienciadedatos/dados), crie uma [issue](https://github.com/cienciadedatos/dados/issues) no repositório do pacote.
 
+## Fluxo de trabalho
 
+- O envio da tradução deverá ser feito via GitHub. 
+   > TO DO: Fazer um guia sobre como fazer a tradução no GitHub.
 
+- O acompanhamento do status das traduções é feito em um [Projeto no GitHub](https://github.com/orgs/cienciadedatos/projects/2/). Todos os capítulos do livro estão listados neste projeto, e estão vinculados em uma [Issue do GitHub](https://github.com/cienciadedatos/pt-r4ds/issues).
+
+- Discussões e acompanhamentos específicos de algum capítulo deverão ser feitos na issue correspondente. O nome da issue possui o nome do capítulo em `.qmd`.
+
+- Antes de iniciar a traduzir, verifique no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/) se o capítulo já está sendo traduzido por alguém, ou disponível para ser traduzido.
+
+- Após encontrar no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/) o capítulo que deseja traduzir, escreva na issue correspondente ao capítulo que deseja traduzir o mesmo. Caso tenha dificuldades em encontrar a issue, procure pelo nome do arquivo do capítulo na [lista de issues do repositório](https://github.com/cienciadedatos/pt-r4ds/issues).
+
+- A [@beatrizmilz](https://github.com/beatrizmilz) deverá registrar no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/) quem são as pessoas que estão traduzindo e revisando os capítulos.
+
+- Após constar no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/) que irá traduzir o capítulo escolhido, é preciso realizar a tradução em uma nova branch. 
+
+- A pessoa responsável pela tradução deve trabalhar no arquivo `.qmd` do respectivo capítulo. Não deve fazer commit de arquivos não relacionados ao capítulo, ou desnecessários. 
+
+- Uma vez concluída a proposta de tradução, é necessário verificar se é possível gerar o livro em formato html localmente. Os arquivos HTML gerados localmente não devem ser adicionados na branch.
+
+- Após essa verificação, criar um pull request. 
+
+- Com o pull request da versão 1 da tradução criado, duas pessoas deverão realizar a tradução, devendo ser indicadas também no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/).
+
+-  Os comentários sobre a tradução devem ser feitos no próprio pull request.
+
+- Após a finalização da revisão, os comentários deverão ser resolvidos (aceitos ou respondidos), e o pull request será aceito.
