@@ -183,6 +183,11 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 - Sobre números: no texto e código, manter o separador decimal como `.`,  para facilitar o entendimento de que é assim que o R aceita. 
 - Ao citar um Painl do RStudio, deixar como "Painel tal (*nome do painel em inglês*)". Assim facilita quando a pessoa for usar o RStudio, pois a IDE não é traduzida. Ex: painel ambiente (*Environment*).
 
+| Termo em inglês | Exemplo traduzido |
+|-----------------|-------------------|
+| environment | Painel ambiente (*Environment*) |
+| help | Painel ajuda (*Help*) |
+
 - As vezes a tradução literal não faz tanto sentido. É melhor facilitar o entendimento. 
 
  **EM CONSTRUÇÃO**
