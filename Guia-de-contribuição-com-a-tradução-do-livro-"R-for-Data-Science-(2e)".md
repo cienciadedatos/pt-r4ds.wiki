@@ -135,9 +135,15 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 <img width="50%" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/ba3a0b48-8fb4-48f1-aa32-371063bfdc14">
 
-- Após escrever a mensagem, clique em "Add single comment".
+- Após escrever a mensagem, clique em "Start a review".
 
 <img width="40%" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/47371b57-021c-405f-b226-0c13c120ffd0">
+
+- Você pode criar todas as mensagens e sugestões, e enviá-las de uma vez. Caso não consiga terminar no mesmo dia, envie suas sugestões antes de fechar a página, e avise na issue que a revisão ainda está em andamento. Assim não corre o risco de perder o que foi feito!
+
+- Para enviar as sugestões, clique em "Finish your review" (no canto superior direito), escreva uma mensagem e envie sua revisão!
+
+<img width="772" alt="" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/f3402853-1f6c-4d23-a650-239fd7bda525">
 
 
 ## Orientações gerais sobre a tradução
