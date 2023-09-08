@@ -71,18 +71,30 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - Após constar no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/) que irá traduzir o capítulo escolhido, é preciso realizar a tradução em uma nova branch. 
 
-- A pessoa responsável pela tradução deve trabalhar no arquivo `.qmd` do respectivo capítulo. Não deve fazer commit de arquivos não relacionados ao capítulo, ou desnecessários. 
+- Faça um fork do repositório (isso é necessário apenas uma vez, antes de fazer a primeira contribuição).
+
+- Clone o repositório no seu computador, e abra-o no RStudio.
+
+- Crie uma branch para ser usada na tradução do capítulo. Trabalhe apenas em um capítulo por branch.
+
+- A pessoa responsável pela tradução deve trabalhar no arquivo `.qmd` do respectivo capítulo. Não deve fazer commit de arquivos não relacionados ao capítulo, ou desnecessários. Não faça commit de arquivos HTML gerados.
+
+- A tradução deverá ser feita substituindo os textos e códigos existentes, porém sem alterar a estrutura e marcações em markdown.
+
+- Faça commits com a tradução e faça "Git push".
+
+
 
 - Uma vez concluída a proposta de tradução, é necessário verificar se é possível gerar o livro em formato html localmente. Os arquivos HTML gerados localmente não devem ser adicionados na branch.
 
-- Após essa verificação, criar um pull request. O nome do pull request deve ser estruturado da seguinte forma: "Tradução: {nome_do_arquivo.qmd}".
+- Após essa verificação, criar um pull request. O nome do pull request deve ser estruturado da seguinte forma: "Tradução: {nome_do_arquivo.qmd}". O pull request deverá ser feito para a branch `main` do repositório `cienciadedatos/pt-r4ds`. CUIDADO: Ao criar o Pull Request, a primeira opcão oferecida é enviar para o repositório original do livro em inglês.
 
-- Com o pull request da versão 1 da tradução criado, duas pessoas deverão realizar a tradução, devendo ser indicadas também no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/).
+- Com o pull request da primeira versão da tradução criado, duas pessoas deverão realizar a tradução, devendo ser indicadas também no [Projeto](https://github.com/orgs/cienciadedatos/projects/2/).
 
 - Os comentários sobre a tradução devem ser feitos no próprio pull request.
     > TO DO: Fazer um guia sobre como fazer a revisão da tradução no GitHub.
 
-- Após a finalização da revisão, os comentários deverão ser resolvidos (aceitos ou respondidos), e o pull request será aceito.
+- Após a finalização da revisão, os comentários deverão ser resolvidos (aceitos ou respondidos), e quando consolidado, o pull request será aceito.
 
 
 ## Orientações gerais sobre a tradução
@@ -93,7 +105,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - Evite alterar o significado das frases.
 
-- Evite definir um gênero para a pessoa que está lendo, usando uma linguagem mais neutra. Por exemplo: prefira usar "te orientar" ao invés de "orientá-lo". @brunomioto
+- Evite definir um gênero para a pessoa que está lendo, usando uma linguagem mais neutra. Por exemplo: prefira usar "te orientar" ao invés de "orientá-lo". 
 
 - Não traduzir os outputs do R, como mensagens de erro, warnings, resultados, entre outros. Caso seja necessário, execute o código e copie e cole o output do console atualizado.
 
