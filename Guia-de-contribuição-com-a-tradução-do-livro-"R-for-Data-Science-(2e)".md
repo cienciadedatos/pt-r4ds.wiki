@@ -88,7 +88,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - Crie uma branch para ser usada na tradução do capítulo. Trabalhe apenas em um capítulo por branch.
 
-- A pessoa responsável pela tradução deve trabalhar no arquivo `.qmd` do respectivo capítulo. Não deve fazer commit de arquivos não relacionados ao capítulo, ou desnecessários. Não faça commit de arquivos HTML gerados.
+- A pessoa responsável pela tradução deve trabalhar no arquivo `.qmd` do respectivo capítulo. **Não deve fazer commit de arquivos não relacionados ao capítulo, ou desnecessários. Não faça commit de arquivos HTML gerados.**
 
 - A tradução deverá ser feita substituindo os textos e códigos existentes, porém sem alterar a estrutura e marcações em markdown.
 
@@ -137,7 +137,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - Após escrever a mensagem, clique em "Add single comment".
 
-<img width="20%" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/47371b57-021c-405f-b226-0c13c120ffd0">
+<img width="40%" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/47371b57-021c-405f-b226-0c13c120ffd0">
 
 
 ## Orientações gerais sobre a tradução
