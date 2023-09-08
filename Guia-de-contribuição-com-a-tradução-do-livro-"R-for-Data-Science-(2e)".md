@@ -82,7 +82,6 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 ## Passo-a-passo para enviar a tradução
 
-
 - Faça um fork do repositório (isso é necessário apenas uma vez, antes de fazer a primeira contribuição).
 
 - Clone o repositório no seu computador, e abra-o no RStudio.
