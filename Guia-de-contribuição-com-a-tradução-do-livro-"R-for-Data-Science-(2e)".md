@@ -98,6 +98,47 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - Após essa verificação, criar um pull request. O nome do pull request deve ser estruturado da seguinte forma: "Tradução: {nome_do_arquivo.qmd}". O pull request deverá ser feito para a branch `main` do repositório `cienciadedatos/pt-r4ds`. CUIDADO: Ao criar o Pull Request, a primeira opcão oferecida é enviar para o repositório original do livro em inglês.
 
+- Na mensagem do Pull Request, registre todas as dúvidas e/ou incertezas que tenha tido ao traduzir, assim as pessoas que revisarem o capítulo podem se atentar aos pontos citados.
+
+
+## Passo-a-passo para realizar a revisão
+
+- Cada tradução de capítulo deverá ser revisado por duas pessoas diferentes.
+
+- É importante que as pessoas que irão revisar as traduções também leiam esse guia de orientações, para que as traduções sigam os mesmos padrões.
+
+- Para iniciar a revisão, [escolha um capítulo para revisar que esteja marcado com a label "Precisa: Revisor(a)"](https://github.com/cienciadedatos/pt-r4ds/pulls?q=is%3Apr+is%3Aopen+label%3A%22Precisa%3A+Revisor%28a%29%22).
+
+![imagem](https://github.com/cienciadedatos/pt-r4ds/assets/42153618/f4b9916b-2a09-4dab-9b0c-8f3634bf1246)
+
+
+- Escolhido o capítulo para revisar, clique na issue correspondente, e escreva um comentário dizendo que irá revisar o capítulo. Exemplo:
+
+![imagem](https://github.com/cienciadedatos/pt-r4ds/assets/42153618/aedf7384-e6ff-4eab-96da-e2a77c31e3e8)
+
+![imagem](https://github.com/cienciadedatos/pt-r4ds/assets/42153618/b2afca1a-6704-46d1-a0bf-d07ac2e5ea24)
+
+- Clique na aba "Files changed". No botão de engrenagem, verifique se a opção escolhida para "Diff View" é "Split". Essa visualização facilitará a revisão, pois permite que as traduções sejam vistas lado a lado.
+<img width="1469" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/0028574f-c552-4377-9eb0-aefc64b5f40c">
+
+- Revise a tradução. Caso encontre algo que precisa ser discutido, ou alterado, clique no botão + ao lado da linha do código alterado. Uma caixa aparecerá onde é possível deixar uma mensagem ou sugestão de alteração. 
+
+- Caso queira deixar uma sugestão de alteração, clique no botão aonde mostra uma folha com o sinal de mais e menos, e será gerado um template de sugestão mais fácil de ser resolvido posteriormente: 
+
+
+<center><img width="10%" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/18b4d07c-e2fa-4395-9252-655159038e36"></center>
+
+
+<center><img width="50%" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/2a8c7da7-f03f-48ca-a6da-23d8b83c6fd6"></center>
+
+- Escreva a sugestão de alteração, e antes de enviar, clique em "Preview". Verifique se a contribuição está correta. 
+
+<img width="50%" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/ba3a0b48-8fb4-48f1-aa32-371063bfdc14">
+
+- Após escrever a mensagem, clique em "Add single comment".
+
+<img width="20%" alt="imagem" src="https://github.com/cienciadedatos/pt-r4ds/assets/42153618/47371b57-021c-405f-b226-0c13c120ffd0">
+
 
 ## Orientações gerais sobre a tradução
 
