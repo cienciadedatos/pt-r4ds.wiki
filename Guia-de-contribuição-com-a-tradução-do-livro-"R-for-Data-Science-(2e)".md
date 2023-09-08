@@ -101,7 +101,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 ## Orientações gerais sobre a tradução
 
-- Não alterar a identação dos blocos de código.
+- Não alterar a indentação dos blocos de código.
 
 - As bases de dados a serem usadas devem ser do [pacote dados](https://github.com/cienciadedatos/dados).
 
