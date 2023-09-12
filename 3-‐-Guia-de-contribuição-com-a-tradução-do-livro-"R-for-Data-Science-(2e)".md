@@ -6,13 +6,21 @@
 
 As bases de dados utilizadas no livro foram traduzidas no [pacote dados](https://github.com/cienciadedatos/dados) para o Português. Os dados utilizados na tradução dos capítulos deverão ser deste pacote.
 
-Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](https://github.com/cienciadedatos/dados), crie uma [issue](https://github.com/cienciadedatos/dados/issues) no repositório do pacote.
+Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](https://github.com/cienciadedatos/dados), ou alguma base que está no livro e não foi traduzida, crie uma [issue](https://github.com/cienciadedatos/dados/issues) no repositório do pacote.
 
 ## Orientações gerais sobre a tradução
 
+- A tradução será feita seguindo a língua portuguesa utilizada no Brasil.
+
+- As vezes a tradução literal não faz tanto sentido. É melhor facilitar o entendimento. 
+
+- Não é necessário traduzir as imagens: isso será feito por uma pessoa específica da equipe (a definir).
+
 - Não alterar a indentação dos blocos de código.
 
-- Não alterar as marcaçõescom markdown.
+- Não alterar as marcações com markdown.
+
+- Só faça commit dos arquivos que você está trabalhando.
 
 - As bases de dados a serem usadas devem ser do [pacote dados](https://github.com/cienciadedatos/dados).
 
@@ -29,9 +37,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 - Não traduzir os outputs do R, como mensagens de erro, warnings, resultados, entre outros. Caso seja necessário, execute o código e copie e cole o output do console atualizado.
 
-- Não traduzir nome de funções do R.
-
-- Não editar as marcações de markdown ao longo do texto.
+- Não traduzir nome de funções e argumentos de funções. 
 
 - Ao traduzir um termo que não é tão comum em português, escreva a versão original também entre parênteses e em itálico. Exemplo: dados faltantes (*missing values*). Exemplos:
 
@@ -43,6 +49,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 - As palavras em inglês devem estar em itálico (envolvendo a palavra com `*`).
 
 - Sobre números: no texto e código, manter o separador decimal como `.`,  para facilitar o entendimento de que é assim que o R aceita. 
+
 - Ao citar um Painl do RStudio, deixar como "Painel tal (*nome do painel em inglês*)". Assim facilita quando a pessoa for usar o RStudio, pois a IDE não é traduzida. Ex: painel ambiente (*Environment*).
 
 | Termo em inglês | Exemplo traduzido |
@@ -50,4 +57,3 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 | environment | Painel ambiente (*Environment*) |
 | help | Painel ajuda (*Help*) |
 
-- As vezes a tradução literal não faz tanto sentido. É melhor facilitar o entendimento. 
