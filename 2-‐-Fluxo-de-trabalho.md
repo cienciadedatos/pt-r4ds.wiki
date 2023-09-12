@@ -1,6 +1,5 @@
 
 - O envio da tradução deverá ser feito via GitHub. 
-   > TO DO: Fazer um guia sobre como fazer a tradução no GitHub.
 
 - O acompanhamento do status das traduções é feito em um [Projeto no GitHub](https://github.com/orgs/cienciadedatos/projects/2/). Todos os capítulos do livro estão listados neste projeto, e estão vinculados em uma [Issue do GitHub](https://github.com/cienciadedatos/pt-r4ds/issues).
 
