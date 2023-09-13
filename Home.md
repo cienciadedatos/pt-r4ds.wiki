@@ -43,7 +43,11 @@ Essa lista será expandida conforme mais pessoas contribuem com o projeto.
 
 - Fernanda Fiel Peres [@fernandaperes](https://github.com/fernandaperes) - tradução.
 
-- Bruno Mioto  [@brunomioto](https://github.com/brunomioto) - tradução.
+- Bruno Mioto  [@brunomioto](https://github.com/brunomioto) - tradução, revisão.
+
+- Caio Lente [@clente](https://github.com/clente) - revisão.
+
+- Julio Trecenti [@jtrecenti](https://github.com/jtrecenti) - revisão.
 
 
 
