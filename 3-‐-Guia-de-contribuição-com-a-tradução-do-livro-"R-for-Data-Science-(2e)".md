@@ -68,4 +68,4 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 | workflow | fluxo de trabalho |
 | code style | ??? | 
 | RStudio command palette | ??? | 
-| 
+| autocomplete | ??? |  
