@@ -76,3 +76,4 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 | Termo em inglês | Exemplo traduzido |
 |-----------------|-------------------|
 | pipe | o/um *pipe* |
+| pipeline | o/um *pipeline* | 
