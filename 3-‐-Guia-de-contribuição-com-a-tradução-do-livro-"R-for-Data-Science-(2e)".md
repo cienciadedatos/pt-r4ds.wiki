@@ -43,17 +43,29 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 | Termo em inglês | Exemplo traduzido |
 |-----------------|-------------------|
-| missing values| valores faltantes (*missing values*) |
+| addins | ??? (*addins*) |
 | aesthetic | atributos estéticos (*aesthetic*) |
+| missing values| valores faltantes (*missing values*) |
+
 
 - As palavras em inglês devem estar em itálico (envolvendo a palavra com `*`).
 
 - Sobre números: no texto e código, manter o separador decimal como `.`,  para facilitar o entendimento de que é assim que o R aceita. 
 
-- Ao citar um Painl do RStudio, deixar como "Painel tal (*nome do painel em inglês*)". Assim facilita quando a pessoa for usar o RStudio, pois a IDE não é traduzida. Ex: painel ambiente (*Environment*).
+- Ao citar um Painel do RStudio, deixar como "Painel tal (*nome do painel em inglês*)". Assim facilita quando a pessoa for usar o RStudio, pois a IDE não é traduzida. Ex: painel ambiente (*Environment*).
 
 | Termo em inglês | Exemplo traduzido |
 |-----------------|-------------------|
 | environment | Painel ambiente (*Environment*) |
 | help | Painel ajuda (*Help*) |
 
+- Para padronizar a tradução, é importante acordar sobre alguns termos. A lista a seguir será ampliada conforme a tradução for avançando:
+
+
+| Termo em inglês | Exemplo traduzido |
+|-----------------|-------------------|
+| the whole game (trata-se do nome de uma parte do livro) | visão geral |
+| workflow | fluxo de trabalho |
+| code style | ??? | 
+| RStudio command palette | ??? | 
+| 
