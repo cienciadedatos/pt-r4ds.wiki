@@ -69,3 +69,10 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 | code style | ??? | 
 | RStudio command palette | ??? | 
 | autocomplete | ??? |  
+
+
+- Existem termos que não traduzimos, mas devem ser deixados em itálico:
+
+| Termo em inglês | Exemplo traduzido |
+|-----------------|-------------------|
+| pipe | o/um *pipe* |
