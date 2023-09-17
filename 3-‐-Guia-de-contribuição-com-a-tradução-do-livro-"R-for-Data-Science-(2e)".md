@@ -88,13 +88,3 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 
 
-
-    mapping: mapeamento
-    aesthetics: atributos estéticos
-    scaling: dimensionamento
-    geometrical object: geometria
-    the geom: a geometria
-    labels: rótulos (eu até pensei em títulos mas pode ficar confuso)
-    binwidth: largura de intervalo
-    data frame: data frame
-
