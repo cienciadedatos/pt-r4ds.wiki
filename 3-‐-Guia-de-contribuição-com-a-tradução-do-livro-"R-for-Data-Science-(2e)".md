@@ -69,7 +69,13 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 | workflow | fluxo de trabalho |
 | code style | estilo de código | 
 | command palette | paleta de comando | 
-
+| mapping | mapeamento |
+| aesthetics | atributos estéticos | 
+| scaling | dimensionamento | 
+| geometrical object | geometria | 
+| the geom | a geometria | 
+| labels | rótulos | 
+| binwidth | largura de intervalo | 
 
 
 - Existem termos que não traduzimos, mas devem ser deixados em itálico:
@@ -78,3 +84,17 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 |-----------------|-------------------|
 | pipe | o/um *pipe* |
 | pipeline | o/um *pipeline* | 
+| data frame | o/um *data frame* | 
+
+
+
+
+    mapping: mapeamento
+    aesthetics: atributos estéticos
+    scaling: dimensionamento
+    geometrical object: geometria
+    the geom: a geometria
+    labels: rótulos (eu até pensei em títulos mas pode ficar confuso)
+    binwidth: largura de intervalo
+    data frame: data frame
+
