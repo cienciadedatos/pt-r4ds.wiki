@@ -46,6 +46,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 | addins | ??? (*addins*) |
 | aesthetic | atributos estéticos (*aesthetic*) |
 | missing values| valores faltantes (*missing values*) |
+| autocomplete | recurso de autocompletar (*autocomplete*) |  
 
 
 - As palavras em inglês devem estar em itálico (envolvendo a palavra com `*`).
@@ -66,9 +67,9 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 |-----------------|-------------------|
 | the whole game (trata-se do nome de uma parte do livro) | visão geral |
 | workflow | fluxo de trabalho |
-| code style | ??? | 
-| RStudio command palette | ??? | 
-| autocomplete | ??? |  
+| code style | estilo de código | 
+| command palette | paleta de comando | 
+
 
 
 - Existem termos que não traduzimos, mas devem ser deixados em itálico:
