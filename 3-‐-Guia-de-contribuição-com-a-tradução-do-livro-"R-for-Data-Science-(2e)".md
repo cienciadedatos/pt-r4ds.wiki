@@ -1,6 +1,3 @@
-**EM CONSTRUÇÃO**
-
-- https://github.com/clente/pt-bR
 
 ## Bases de dados
 
