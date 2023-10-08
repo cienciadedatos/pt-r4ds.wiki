@@ -45,7 +45,7 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 | Termo em inglês | Exemplo traduzido |
 |-----------------|-------------------|
-| addins | ??? (*addins*) |
+| RStudio addins | complementos do RStudio (*addins*) |
 | aesthetic | atributos estéticos (*aesthetic*) |
 | missing values| valores faltantes (*missing values*) |
 | autocomplete | recurso de autocompletar (*autocomplete*) |  
@@ -67,17 +67,20 @@ Caso encontre algum erro ou problema com alguma base de dados do [pacote dados](
 
 | Termo em inglês | Exemplo traduzido |
 |-----------------|-------------------|
-| the whole game (trata-se do nome de uma parte do livro) | visão geral |
-| workflow | fluxo de trabalho |
+| aesthetics | atributos estéticos | 
+| binwidth | largura de intervalo | 
 | code style | estilo de código | 
 | command palette | paleta de comando | 
+| labels | rótulos | 
 | mapping | mapeamento |
-| aesthetics | atributos estéticos | 
-| scaling | dimensionamento | 
 | geometrical object | geometria | 
 | the geom | a geometria | 
-| labels | rótulos | 
-| binwidth | largura de intervalo | 
+| reproducible | reprodutível |
+| scaling | dimensionamento | 
+| the whole game (trata-se do nome de uma parte do livro) | visão geral |
+| workflow | fluxo de trabalho |
+
+Esse guia também tem um grande glossário que podemos usar de referência: https://contributor.r-project.org/translations/Conventions_for_Languages/Brazilian%E2%80%90Portugese-specific-translations.html#glossary
 
 
 - Existem termos que não traduzimos, mas devem ser deixados em itálico:
