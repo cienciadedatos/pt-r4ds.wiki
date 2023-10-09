@@ -88,5 +88,6 @@ Esse guia também tem um grande glossário que podemos usar de referência: http
 | pipeline | o/um *pipeline* | 
 | data frame | o/um *data frame* | 
 
+- Preserve sempre que possível as siglas e termos no original também, pois isso ajuda muito quem está lendo a entender não apenas a origem, como também como são usados alguns termos de forma mais abrangente (pense no caso de buscas no google para conteúdos semelhantes/complementares). (COLOCAR EXEMPLOS)
 
 
