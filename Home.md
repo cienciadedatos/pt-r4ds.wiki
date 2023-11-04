@@ -45,6 +45,10 @@ Essa lista será expandida conforme mais pessoas contribuem com o projeto.
 
 - Bruno Mioto  [@brunomioto](https://github.com/brunomioto) - tradução, revisão.
 
+- Halian Vilela [@halian-vilela](https://github.com/halian-vilela) - tradução, revisão.
+
+- Alberson Miranda [@albersonmiranda](https://github.com/albersonmiranda) - tradução, revisão.
+
 - Caio Lente [@clente](https://github.com/clente) - revisão.
 
 - Julio Trecenti [@jtrecenti](https://github.com/jtrecenti) - revisão.
