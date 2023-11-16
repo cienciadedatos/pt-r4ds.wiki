@@ -1,6 +1,8 @@
 
 - O envio da tradução deverá ser feito via GitHub. 
 
+- Caso você esteja contribuindo pela primeira vez, recomendamos que faça primeiro uma **revisão**, pois é mais simples do que a tradução.
+
 - O acompanhamento do status das traduções é feito em um [Projeto no GitHub](https://github.com/orgs/cienciadedatos/projects/2/). Todos os capítulos do livro estão listados neste projeto, e estão vinculados em uma [Issue do GitHub](https://github.com/cienciadedatos/pt-r4ds/issues).
 
 - Discussões e acompanhamentos específicos de algum capítulo deverão ser feitos na issue correspondente. O nome da issue possui o nome do capítulo em `.qmd`.
