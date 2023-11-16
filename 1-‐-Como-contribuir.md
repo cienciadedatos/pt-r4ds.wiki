@@ -8,4 +8,4 @@ Caso você tenha interesse em contribuir com o projeto, siga esse passo a passo:
 
 - Entre no [Slack da Latin-R](https://latin-r.slack.com/join/shared_invite/enQtNDA3MjM3MTQwOTM1LTg3ZWMyNWU3MGI2MGM5YzU0MGU4NWE5NjYwMjBhMGZmYTQzYTA0ODZlOTE1NDc0YzIwM2NhYTJiNDQyZjMzZjc), em um canal chamado `#traducao-r4ds`, e se apresente por lá, indicando qual é o seu nome de usuário no [GitHub](https://github.com/).
 
-- Leia o guia de contribuição (essa wiki!).
+- Leia o guia de tradução: https://cienciadedatos.github.io/guia-traducao-ptbr/ 
