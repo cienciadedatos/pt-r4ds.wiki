@@ -1,3 +1,11 @@
+## Versão longa
+
+Leia em: https://cienciadedatos.github.io/guia-traducao-ptbr/ , na seção "Traduções via GitHub"
+
+
+## Versão resumida
+
+Esse passo a passo é útil caso você já tenha experiência com o uso do Git e do GitHub.
 
 - Faça um fork do repositório (isso é necessário apenas uma vez, antes de fazer a primeira contribuição).
 
