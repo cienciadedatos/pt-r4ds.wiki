@@ -31,26 +31,5 @@ A equipe de tradução utiliza o [Slack da Latin-R](https://latin-r.slack.com/jo
 
 ## Equipe
 
-Essa lista será expandida conforme mais pessoas contribuem com o projeto.
-
-- Beatriz Milz [@beatrizmilz](https://github.com/beatrizmilz) - Gestão da tradução do livro em Português, [gestão da tradução do pacote dados](https://cienciadedatos.github.io/dados/), tradução, revisão.
-
-- Riva Quiroga [@rivaquiroga](https://github.com/rivaquiroga) - Gestão da tradução do livro em Espanhol, [idealização e mantenedora do pacote dados](https://cienciadedatos.github.io/dados/). 
-
-- Marcus Ramalho [@nextmarte](https://github.com/nextmarte) - tradução, revisão.
-
-- Fernanda Fiel Peres [@fernandaperes](https://github.com/fernandaperes) - tradução.
-
-- Bruno Mioto  [@brunomioto](https://github.com/brunomioto) - tradução, revisão.
-
-- Halian Vilela [@halian-vilela](https://github.com/halian-vilela) - tradução, revisão.
-
-- Alberson Miranda [@albersonmiranda](https://github.com/albersonmiranda) - tradução, revisão.
-
-- Caio Lente [@clente](https://github.com/clente) - revisão.
-
-- Julio Trecenti [@jtrecenti](https://github.com/jtrecenti) - revisão.
-
-
-
-
+Consulte em:
+https://cienciadedatos.github.io/guia-traducao-ptbr/equipe.html
